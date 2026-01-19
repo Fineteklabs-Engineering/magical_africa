@@ -111,6 +111,10 @@ background-color: transparent;
   background-color: rgb(247, 237, 227);
 }
 
+.problem1 span i{
+  font-size: 1.5rem;
+  color: rgb(210, 123, 58);
+}
 .text2{
   display: flex;
   flex-direction: column;
