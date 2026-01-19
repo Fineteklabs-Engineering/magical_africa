@@ -155,7 +155,20 @@ background-color: #145a34;
     padding-top: 1.8rem;
   }
   .team1{
-    height: 700px;
-    max-width: 500px;
+    height: 650px;
+    max-width: 450px;
+  }
+  .team p{
+    padding-top: 2rem;
+  }
+  .team-section{
+    margin-top: 6rem;
+    padding-bottom: 6rem;
+  }
+  .team1{
+    padding: 2rem;
+  }
+  .team1 p{
+    padding-top: 1.5rem;
   }
 }

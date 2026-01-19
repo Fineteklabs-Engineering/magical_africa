@@ -42,7 +42,7 @@
 }
 
 .problem-image{
-background-image: url(images/African-storytelling.jpg);
+background-image: url(images/Learn-Language2.jpg);
 background-position: center;
 background-size: cover;
 background-repeat: no-repeat;
@@ -321,5 +321,8 @@ background-color: transparent;
   }
   .solution-box{
     margin-top: 6rem;
+  }
+  .problem-text-p{
+    width: 90%;
   }
 }
