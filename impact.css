@@ -124,6 +124,18 @@
     padding-left: 1rem;
     padding-right: 1rem;
   }
+    .impact-boxes{
+    flex-direction: column;
+   
+  }
+  .impact1{
+    max-width: 100%;
+    gap: 10px;
+  }
+.impact1 h1{
+ align-self: center;
+}
+
 
 }
 
