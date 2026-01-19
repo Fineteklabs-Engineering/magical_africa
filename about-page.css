@@ -107,8 +107,8 @@ background-color: transparent;
   justify-content: center;
   width: 50px;
   height: 50px;
-  border: 1px solid #EA580C;
-
+  border: none;
+  background-color: rgb(247, 237, 227);
 }
 
 .text2{
@@ -118,6 +118,7 @@ background-color: transparent;
 
 .problem1 h1{
   font-size: 1rem;
+ 
 }
 
 .problem1 p{
@@ -268,6 +269,7 @@ background-color: transparent;
     padding-left: 1rem;
     padding-right: 1rem;
   }
+
   
   .solution-box{
     gap: 15px;
@@ -309,8 +311,15 @@ background-color: transparent;
 
   .our-solution{
      padding-top: 4rem;
+     padding-bottom: 8rem;
   }
  .solution1{
   height: 500px;
  }
+   .our-solution p{
+    padding-top: 2rem;
+  }
+  .solution-box{
+    margin-top: 6rem;
+  }
 }

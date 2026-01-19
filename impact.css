@@ -103,5 +103,8 @@
   max-width: 320px;
   height: 300;
  }
+ .our-impact p{
+  padding-top: 2rem;
+ }
 }
 
