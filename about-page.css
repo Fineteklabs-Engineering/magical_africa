@@ -330,3 +330,27 @@ background-color: transparent;
     width: 90%;
   }
 }
+
+
+@media screen and (max-width:768px) {
+  .mission-vision{
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+
+.problem-page{
+  flex-direction: column;
+  padding-left: 1rem;
+padding-right: 1rem;
+}
+
+@media screen and (max-width:480px) {
+ .mission-vision h1{
+  font-size: 1.4rem;
+ } 
+ .mission-vision p{
+  font-size: 1rem;
+ }
+}

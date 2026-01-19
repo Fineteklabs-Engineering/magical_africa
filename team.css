@@ -172,3 +172,9 @@ background-color: #145a34;
     padding-top: 1.5rem;
   }
 }
+
+@media screen and (max-width:480px){
+  .team-section{
+    flex-direction: column;
+  }
+}

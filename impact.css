@@ -108,3 +108,40 @@
  }
 }
 
+
+
+@media screen and (max-width:768px){
+  .our-impact{
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .our-impact h1{
+ align-self: self-start;
+  }
+
+  .achievements{
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+}
+
+
+@media screen and (max-width:480px) {
+
+  .impact-boxes{
+    flex-direction: column;
+   
+  }
+  .impact1{
+    max-width: 100%;
+    gap: 10px;
+  }
+.impact1 h1{
+ align-self: center;
+}
+
+
+  
+}
