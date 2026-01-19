@@ -109,6 +109,13 @@ height: 3px;
   flex: 1.7;
 }
 
+.img1 { background-image: url(images/explore-identity.jpg); }
+.img2 { background-image: url(images/Igbo.jpg); }
+.img3 { background-image: url(images/kitenge2.jpg); }
+.img4 { background-image: url(images/learn-language.jpg); }
+.img5 { background-image: url(images/Learn-Language2.jpg); }
+
+
 .ceremony-text{
   flex: 1;
   display: flex;
